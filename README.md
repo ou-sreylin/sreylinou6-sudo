@@ -60,23 +60,23 @@ Hi! I'm **Ou Sreylin**, also known as **linart**. I study Information Technology
       <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
     </td>
-    <td width="50%" valign="top">
+    <!-- <td width="50%" valign="top">
       <h3>☕ Cyber Cafe Management & POS</h3>
       <p>Internet cafe management with food ordering: Admin panel, POS, and a customer ordering screen.</p>
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
       <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-    </td>
+    </td> -->
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <!-- <td width="50%" valign="top">
       <h3>👕 Clothing Store E-Commerce</h3>
       <p>Full online clothing store with user accounts, shopping cart, and a product management dashboard.</p>
       <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-    </td>
+    </td> -->
     <td width="50%" valign="top">
       <h3>✅ Task API & Task App</h3>
       <p>Daily task management system with a RESTful API for managing user data.</p>
@@ -86,14 +86,14 @@ Hi! I'm **Ou Sreylin**, also known as **linart**. I study Information Technology
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <!-- <td width="50%" valign="top">
       <h3>🍜 Coffee & Restaurant Ordering</h3>
       <p>Coffee and food ordering system with automatic notifications through a Telegram Bot.</p>
       <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Telegram_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
-    </td>
+    </td> -->
     <td width="50%" valign="top">
       <h3>🏫 Attendance & School CMS</h3>
       <p>Student and teacher attendance management plus a content management system (MVC architecture).</p>
